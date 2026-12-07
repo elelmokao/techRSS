@@ -2,7 +2,7 @@
 
 TechRSS aggregates techical blog posts using RSS feeds and updates at every Monday.
 
-Lastest Post: [2026-11-30](https://github.com/kao-fu/techRSS/blob/main/archive/2026-11-30.md)
+Lastest Post: [2026-12-07](https://github.com/kao-fu/techRSS/blob/main/archive/2026-12-07.md)
 
 ## Features
 
